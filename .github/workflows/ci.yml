@@ -5,7 +5,7 @@ on: [push]
 jobs:
   docs:
     name: pandoc to vimdoc
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     if: ${{ github.ref == 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v4
